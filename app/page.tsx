@@ -7,7 +7,7 @@ import Image from 'next/image'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Top Speed Logistics',
+  title: 'Top Speed Shipping',
   description: 'Fast, reliable logistics solutions for your business',
 }
 
@@ -205,4 +205,3 @@ export default function Component() {
     </div>
   )
 }
-
