@@ -4,12 +4,6 @@ import React, { useRef } from 'react'
 import { Truck, Package, Clock, Shield, Menu, MapPin, Mail, Phone, ExternalLink, Award } from 'lucide-react'
 import { Button } from "@/components/ui/button"
 import Image from 'next/image'
-import type { Metadata } from 'next'
-
-export const metadata: Metadata = {
-  title: 'Top Speed Shipping',
-  description: 'Fast, reliable logistics solutions for your business',
-}
 
 export default function Component() {
   const contactRef = useRef<HTMLDivElement>(null)
